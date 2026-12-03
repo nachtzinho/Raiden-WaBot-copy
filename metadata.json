@@ -1,0 +1,6 @@
+{
+  "name": "Raiden Turbo Studio",
+  "description": "Gerador de repositório, estúdio de figurinhas e configurador do Raiden Turbo WhatsApp Bot por nacht.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
